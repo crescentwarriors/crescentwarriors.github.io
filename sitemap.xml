@@ -10,7 +10,7 @@
   </url>
   <url>
     <loc>https://crescentwarriorsstudio.com/lions-of-god/</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>https://crescentwarriorsstudio.com/lions-of-god/img/hero.jpg</image:loc><image:title>Lions of God — Hamza on the sands of Badr</image:title></image:image>
@@ -24,6 +24,14 @@
       <video:player_loc>https://www.youtube-nocookie.com/embed/lgkE4lt8nvE</video:player_loc>
       <video:duration>193</video:duration>
       <video:publication_date>2026-10-24</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/OMyZkkEraGY/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Lions of God — Devlog 2</video:title>
+      <video:description>Devlog Episode 2: everything built since Episode 1. The sword strikes land, the lock-on is rebuilt, and Hamza ibn Abdul-Muttalib, may Allah be pleased with him, gets his real outfit and cloak in Unreal Engine 5.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/OMyZkkEraGY</video:player_loc>
+      <video:duration>710</video:duration>
+      <video:publication_date>2026-12-17</video:publication_date>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/GMLQcrj6OEQ/maxresdefault.jpg</video:thumbnail_loc>
